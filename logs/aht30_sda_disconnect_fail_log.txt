@@ -1,0 +1,122 @@
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+
+Sensor Validation System Started
+[TC_01 FAIL] AHT30 not detected at I2C address 0x38
+[TC_02 FAIL] AHT30 initialization failed
+Starting temperature and humidity readings...
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+Temperature: 25.40 C | Humidity: 51.30 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+
+Temperature: 25.59 C | Humidity: 56.68 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+
+Sensor Validation System Started
+[TC_01 PASS] AHT30 detected at I2C address 0x38
+[TC_02 PASS] AHT30 initialization successful
+Starting temperature and humidity readings...
+
+Temperature: 25.50 C | Humidity: 56.17 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 25.49 C | Humidity: 55.41 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 25.46 C | Humidity: 54.87 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 25.46 C | Humidity: 54.26 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 25.44 C | Humidity: 53.68 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 26.65 C | Humidity: 58.16 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 27.27 C | Humidity: 65.78 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 27.22 C | Humidity: 70.34 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 26.42 C | Humidity: 69.57 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 26.53 C | Humidity: 72.05 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 26.20 C | Humidity: 71.67 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 26.09 C | Humidity: 69.27 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 26.00 C | Humidity: 67.13 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 25.91 C | Humidity: 64.76 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 25.85 C | Humidity: 62.54 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 25.80 C | Humidity: 60.68 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+

@@ -1,0 +1,20 @@
+Temperature: 24.96 C | Humidity: 51.32 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 24.96 C | Humidity: 51.40 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 24.95 C | Humidity: 51.34 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+
+Temperature: 24.97 C | Humidity: 51.39 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+

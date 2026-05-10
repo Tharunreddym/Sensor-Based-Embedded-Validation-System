@@ -1,0 +1,18 @@
+Sensor-Based Embedded Validation System using STM32 and AHT30
+
+Built an STM32-based embedded validation system to interface with an AHT30 temperature and humidity sensor using the I2C protocol. The project focused on real-time sensor data acquisition, UART-based logging, validation test cases, and fault detection for sensor communication failures.
+
+Key work included:
+- Configured STM32CubeMX/STM32CubeIDE for GPIO, UART2, and I2C1.
+- Connected AHT30 sensor to STM32 NUCLEO-F401RE using PB8/SCL and PB9/SDA.
+- Implemented Embedded C firmware using STM32 HAL drivers.
+- Read temperature and humidity values from the AHT30 sensor over I2C.
+- Logged validation results through UART using Tera Term.
+- Added test-case-based PASS/FAIL output for sensor detection, initialization, temperature validation, humidity validation, and communication failures.
+- Performed fault validation by disconnecting SDA/SCL lines and confirming timeout/failure handling.
+- Used LD2 LED as a heartbeat indicator to verify firmware execution.
+
+Tools & Technologies:
+STM32 NUCLEO-F401RE, AHT30, Embedded C, STM32 HAL, STM32CubeIDE, STM32CubeMX, I2C, UART, GPIO, Tera Term, Sensor Validation, Fault Testing
+
+This project strengthened my understanding of embedded firmware development, I2C communication, UART debugging, hardware-software integration, and validation testing.
