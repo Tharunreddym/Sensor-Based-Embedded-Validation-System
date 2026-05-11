@@ -3,8 +3,6 @@
 # 🌡️ Sensor-Based Embedded Validation System  
 ## STM32 NUCLEO-F401RE + AHT30 Temperature & Humidity Sensor
 
-<img src="docs/images/aht30_wiring_proof.jpeg" alt="STM32 AHT30 Wiring Proof" width="780"/>
-
 <br/>
 
 ![Platform](https://img.shields.io/badge/Platform-STM32_NUCLEO--F401RE-blue?style=for-the-badge)
@@ -299,13 +297,15 @@ The system successfully validates the AHT30 sensor over I2C using STM32. It capt
 | Fault Detection | ✅ Working |
 | Recovery Testing | ✅ Working |
 
+<img src="docs/images/aht30_wiring_proof.jpeg" alt="STM32 AHT30 Wiring Proof" width="780"/>
+
 </div>
 
 ---
 
 ## 👤 Author
 
-**Narasimha Surya Mukund Goruganthu**
+**Tharun Reddy Mopuru**
 
 Embedded Systems • Firmware Validation • STM32 • I2C • UART • Sensor Validation
 
