@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Embedded HIL Validation Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            margin: 0;
+            padding: 0;
+            color: #1f2937;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0f172a, #1d4ed8);
+            color: white;
+            padding: 32px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 34px;
+        }
+
+        .header p {
+            margin-top: 10px;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 32px auto;
+            padding: 0 20px;
+        }
+
+        .summary {
+            background: white;
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+            margin-bottom: 24px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+            margin-bottom: 24px;
+        }
+
+        .scenario-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .metrics {
+            display: flex;
+            gap: 24px;
+            margin: 16px 0;
+            flex-wrap: wrap;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+
+        th {
+            background: #0f172a;
+            color: white;
+            text-align: left;
+            padding: 12px;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .badge {
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .pass {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .fail {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .pass-row {
+            background: #f8fff9;
+        }
+
+        .fail-row {
+            background: #fff7f7;
+        }
+
+        .footer {
+            text-align: center;
+            color: #64748b;
+            padding: 24px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Embedded HIL Validation Report</h1>
+        <p>STM32 AHT30 Sensor Validation Framework</p>
+    </div>
+
+    <div class="container">
+        <section class="summary">
+            <h2>Execution Summary</h2>
+            <p><strong>Generated At:</strong> 2026-05-11 16:44:10</p>
+            <p><strong>Overall Status:</strong> <span class="badge pass">PASS</span></p>
+            <p><strong>Framework:</strong> Python HIL Automation with UART Log Parsing</p>
+        </section>
+
+        
+            <section class="card">
+                <div class="scenario-header">
+                    <h2>SCL Reconnect Recovery - Expected Test Case Validation</h2>
+                    <span class="badge pass">PASS</span>
+                </div>
+
+                <div class="metrics">
+                    <div><strong>Total Checks:</strong> 3</div>
+                    <div><strong>PASS:</strong> 3</div>
+                    <div><strong>FAIL:</strong> 0</div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Check</th>
+                            <th>Expected</th>
+                            <th>Actual</th>
+                            <th>Status</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                <tr class="pass-row">
+                    <td>TC_03</td>
+                    <td>PASS</td>
+                    <td>PASS</td>
+                    <td><span class="badge pass">PASS</span></td>
+                    <td>TC_03 matched expected status PASS.</td>
+                </tr>
+                
+                <tr class="pass-row">
+                    <td>TC_04</td>
+                    <td>PASS</td>
+                    <td>PASS</td>
+                    <td><span class="badge pass">PASS</span></td>
+                    <td>TC_04 matched expected status PASS.</td>
+                </tr>
+                
+                <tr class="pass-row">
+                    <td>TC_05</td>
+                    <td>PASS</td>
+                    <td>PASS</td>
+                    <td><span class="badge pass">PASS</span></td>
+                    <td>TC_05 matched expected status PASS.</td>
+                </tr>
+                
+                    </tbody>
+                </table>
+            </section>
+            
+            <section class="card">
+                <div class="scenario-header">
+                    <h2>SCL Reconnect Recovery - Sensor Sample Availability</h2>
+                    <span class="badge pass">PASS</span>
+                </div>
+
+                <div class="metrics">
+                    <div><strong>Total Checks:</strong> 2</div>
+                    <div><strong>PASS:</strong> 2</div>
+                    <div><strong>FAIL:</strong> 0</div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Check</th>
+                            <th>Expected</th>
+                            <th>Actual</th>
+                            <th>Status</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                <tr class="pass-row">
+                    <td>Temperature Samples</td>
+                    <td>>= 1</td>
+                    <td>8</td>
+                    <td><span class="badge pass">PASS</span></td>
+                    <td>Found 8 temperature sample(s).</td>
+                </tr>
+                
+                <tr class="pass-row">
+                    <td>Humidity Samples</td>
+                    <td>>= 1</td>
+                    <td>8</td>
+                    <td><span class="badge pass">PASS</span></td>
+                    <td>Found 8 humidity sample(s).</td>
+                </tr>
+                
+                    </tbody>
+                </table>
+            </section>
+            
+    </div>
+
+    <div class="footer">
+        Generated by Embedded HIL Validation Framework
+    </div>
+</body>
+</html>

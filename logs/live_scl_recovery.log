@@ -1,0 +1,36 @@
+FAIL] AHT30 read failed or sensor timeout detected
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+[TC_06 FAIL] AHT30 read failed or sensor timeout detected
+Sensor Validation System Started
+[TC_01 PASS] AHT30 detected at I2C address 0x38
+[TC_02 PASS] AHT30 initialization successful
+Starting temperature and humidity readings...
+Temperature: 24.90 C | Humidity: 52.39 %
+[TTemperature: 24.87 C | Humidity: 52.05 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+Temperature: 24.87 C | Humidity: 51.90 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+Temperature: 24.90 C | Humidity: 51.91 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+Temperature: 24.88 C | Humidity: 51.85 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+Temperature: 24.90 C | Humidity: 51.82 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+Temperature: 24.86 C | Humidity: 51.77 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range
+Temperature: 24.84 C | Humidity: 51.67 %
+[TC_03 PASS] Temperature reading valid
+[TC_04 PASS] Humidity reading valid
+[TC_05 PASS] Sensor data within valid operating range

@@ -1,0 +1,71 @@
+<svg width="1100" height="380" viewBox="0 0 1100 380" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="45%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#fbbf24"/>
+    </marker>
+    <style>
+      .title { font: 800 28px Arial, sans-serif; fill: #ffffff; }
+      .subtitle { font: 500 15px Arial, sans-serif; fill: #dbeafe; }
+      .cardTitle { font: 800 18px Arial, sans-serif; fill: #0f172a; }
+      .cardText { font: 600 13px Arial, sans-serif; fill: #334155; }
+      .badge { font: 800 12px Arial, sans-serif; fill: #ffffff; }
+      .pulse { animation: pulse 1.6s ease-in-out infinite; transform-origin: center; }
+      .flow { stroke-dasharray: 12 12; animation: dash 1.4s linear infinite; }
+      .glow { animation: glow 2.2s ease-in-out infinite; }
+      @keyframes dash { to { stroke-dashoffset: -48; } }
+      @keyframes pulse { 0%,100% { opacity: .7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.05); } }
+      @keyframes glow { 0%,100% { filter: drop-shadow(0 0 2px #a7f3d0); } 50% { filter: drop-shadow(0 0 12px #22c55e); } }
+    </style>
+  </defs>
+  <rect width="1100" height="380" rx="26" fill="url(#bg)"/>
+  <circle cx="950" cy="55" r="90" fill="#38bdf8" opacity="0.12" class="pulse"/>
+  <circle cx="120" cy="310" r="110" fill="#a78bfa" opacity="0.16" class="pulse"/>
+  <text x="55" y="56" class="title">HIL-Style Embedded Validation Bench</text>
+  <text x="55" y="84" class="subtitle">STM32 Sensor Firmware • Live UART Automation • Fault Injection • Validation Reports</text>
+
+  <g filter="url(#shadow)">
+    <rect x="55" y="140" width="185" height="112" rx="18" fill="url(#card)"/>
+    <text x="82" y="175" class="cardTitle">STM32</text>
+    <text x="82" y="200" class="cardText">NUCLEO-F401RE</text>
+    <text x="82" y="224" class="cardText">Embedded C + HAL</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="310" y="140" width="185" height="112" rx="18" fill="url(#card)"/>
+    <text x="338" y="175" class="cardTitle">AHT30</text>
+    <text x="338" y="200" class="cardText">I2C Sensor</text>
+    <text x="338" y="224" class="cardText">Temp + Humidity</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="565" y="140" width="185" height="112" rx="18" fill="url(#card)"/>
+    <text x="595" y="175" class="cardTitle">Python Host</text>
+    <text x="595" y="200" class="cardText">pyserial + pytest</text>
+    <text x="595" y="224" class="cardText">Live UART Capture</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="820" y="140" width="225" height="112" rx="18" fill="url(#card)"/>
+    <text x="852" y="175" class="cardTitle">Reports</text>
+    <text x="852" y="200" class="cardText">HTML • CSV • JSON</text>
+    <text x="852" y="224" class="cardText">PASS/FAIL Evidence</text>
+  </g>
+  <path d="M 245 196 L 305 196" stroke="#fbbf24" stroke-width="5" marker-end="url(#arrow)" class="flow"/>
+  <path d="M 500 196 L 560 196" stroke="#fbbf24" stroke-width="5" marker-end="url(#arrow)" class="flow"/>
+  <path d="M 755 196 L 815 196" stroke="#fbbf24" stroke-width="5" marker-end="url(#arrow)" class="flow"/>
+  <rect x="120" y="292" width="206" height="38" rx="19" fill="#16a34a" class="glow"/>
+  <text x="153" y="316" class="badge">TC_01–TC_09 PASS</text>
+  <rect x="405" y="292" width="235" height="38" rx="19" fill="#dc2626" opacity="0.92"/>
+  <text x="435" y="316" class="badge">SDA/SCL Fault Injection</text>
+  <rect x="720" y="292" width="235" height="38" rx="19" fill="#9333ea" opacity="0.95"/>
+  <text x="752" y="316" class="badge">Automated Evidence Reports</text>
+</svg>

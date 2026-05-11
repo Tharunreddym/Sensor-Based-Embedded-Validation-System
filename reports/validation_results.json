@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-05-11T16:44:10",
+  "overall_status": "PASS",
+  "reports": [
+    {
+      "scenario_name": "SCL Reconnect Recovery - Expected Test Case Validation",
+      "passed": true,
+      "pass_count": 3,
+      "fail_count": 0,
+      "total_checks": 3,
+      "checks": [
+        {
+          "name": "TC_03",
+          "expected": "PASS",
+          "actual": "PASS",
+          "status": "PASS",
+          "details": "TC_03 matched expected status PASS."
+        },
+        {
+          "name": "TC_04",
+          "expected": "PASS",
+          "actual": "PASS",
+          "status": "PASS",
+          "details": "TC_04 matched expected status PASS."
+        },
+        {
+          "name": "TC_05",
+          "expected": "PASS",
+          "actual": "PASS",
+          "status": "PASS",
+          "details": "TC_05 matched expected status PASS."
+        }
+      ]
+    },
+    {
+      "scenario_name": "SCL Reconnect Recovery - Sensor Sample Availability",
+      "passed": true,
+      "pass_count": 2,
+      "fail_count": 0,
+      "total_checks": 2,
+      "checks": [
+        {
+          "name": "Temperature Samples",
+          "expected": ">= 1",
+          "actual": "8",
+          "status": "PASS",
+          "details": "Found 8 temperature sample(s)."
+        },
+        {
+          "name": "Humidity Samples",
+          "expected": ">= 1",
+          "actual": "8",
+          "status": "PASS",
+          "details": "Found 8 humidity sample(s)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Scenario,Check Name,Expected,Actual,Status,Details
+SCL Reconnect Recovery - Expected Test Case Validation,TC_03,PASS,PASS,PASS,TC_03 matched expected status PASS.
+SCL Reconnect Recovery - Expected Test Case Validation,TC_04,PASS,PASS,PASS,TC_04 matched expected status PASS.
+SCL Reconnect Recovery - Expected Test Case Validation,TC_05,PASS,PASS,PASS,TC_05 matched expected status PASS.
+SCL Reconnect Recovery - Sensor Sample Availability,Temperature Samples,>= 1,8,PASS,Found 8 temperature sample(s).
+SCL Reconnect Recovery - Sensor Sample Availability,Humidity Samples,>= 1,8,PASS,Found 8 humidity sample(s).
